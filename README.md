@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio 2026
 
-## Getting Started
+Modern ve profesyonel portfolio web sitesi - Next.js, TypeScript ve Tailwind CSS ile geliştirildi.
 
-First, run the development server:
+## 🚀 Kurulum
+
+### Gereksinimler
+- Node.js 18+ (LTS versiyonu önerilir)
+- npm veya yarn
+
+### Projeyi Çalıştırma
+
+Geliştirme sunucusunu başlatmak için:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcıda [http://localhost:3000](http://localhost:3000) adresini açarak projeyi görüntüleyebilirsiniz.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Sayfayı düzenlemek için `app/page.tsx` dosyasını değiştirebilirsiniz. Dosyayı kaydettiğinizde sayfa otomatik olarak güncellenir.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Teknolojiler
 
-## Learn More
+- **Next.js 16** - React framework
+- **TypeScript** - Tip güvenliği
+- **Tailwind CSS 4** - Modern CSS framework
+- **ESLint** - Kod kalitesi
 
-To learn more about Next.js, take a look at the following resources:
+## 🔗 GitHub'a Bağlama
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. GitHub'da yeni bir repository oluşturun:
+   - GitHub.com'a giriş yapın
+   - Sağ üstteki "+" butonuna tıklayın
+   - "New repository" seçin
+   - Repository adı: `Portfolio-2026` (veya istediğiniz isim)
+   - Public veya Private seçin
+   - **"Initialize this repository with a README" seçeneğini işaretlemeyin** (zaten README var)
+   - "Create repository" butonuna tıklayın
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Yerel repository'yi GitHub'a bağlayın:
 
-## Deploy on Vercel
+```bash
+git remote add origin https://github.com/KULLANICI_ADINIZ/Portfolio-2026.git
+git branch -M main
+git push -u origin main
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Not:** `KULLANICI_ADINIZ` kısmını kendi GitHub kullanıcı adınızla değiştirin.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ VS Code Eklentileri (Önerilen)
+
+VS Code'da şu eklentileri kurmanız önerilir:
+
+1. **Tailwind CSS IntelliSense** - Tailwind class'ları için otomatik tamamlama
+2. **ESLint** - Kod kalitesi kontrolü
+3. **Prettier** - Kod formatlama
+4. **TypeScript and JavaScript Language Features** - TypeScript desteği (genelde varsayılan olarak gelir)
+
+Eklentileri kurmak için:
+- VS Code'da `Ctrl+Shift+X` tuşlarına basın
+- Eklenti adını arayın
+- "Install" butonuna tıklayın
+
+## 🎨 Proje Yapısı
+
+```
+portfolio-2026/
+├── app/              # Next.js App Router dosyaları
+│   ├── page.tsx      # Ana sayfa
+│   ├── layout.tsx    # Root layout
+│   └── globals.css   # Global stiller
+├── public/           # Statik dosyalar (resimler, ikonlar vb.)
+├── package.json      # Proje bağımlılıkları
+└── tsconfig.json     # TypeScript yapılandırması
+```
+
+## 📚 Öğrenme Kaynakları
+
+- [Next.js Dokümantasyonu](https://nextjs.org/docs)
+- [Next.js Öğretici](https://nextjs.org/learn)
+- [Tailwind CSS Dokümantasyonu](https://tailwindcss.com/docs)
+
+## 🚢 Deployment
+
+En kolay deployment yöntemi [Vercel](https://vercel.com) kullanmaktır:
+
+1. GitHub repository'nizi Vercel'e bağlayın
+2. Otomatik olarak deploy edilecektir
+3. Her push'ta otomatik güncellenir
+
+Alternatif olarak:
+- [Netlify](https://www.netlify.com)
+- [AWS Amplify](https://aws.amazon.com/amplify/)
+- Kendi sunucunuz
+
+## 📝 Lisans
+
+Bu proje kişisel kullanım içindir.
